@@ -1,0 +1,34 @@
+// Insertion Sort Implementation
+// Second sorting algorithm for equivalence checking
+
+function sort2(int[] arr, int n) returns int[] {
+    int i = 0;
+    int j = 0;
+    int key = 0;
+    
+    // Pre-condition: array length must be positive
+    assume n > 0;
+    
+    // Insertion sort implementation
+    i = 1;
+    while (i < n) {
+        key = arr[i];
+        j = i - 1;
+        
+        // Move elements that are greater than key
+        // to one position ahead of their current position
+        while (j >= 0 && arr[j] > key) {
+            arr[j + 1] = arr[j];
+            j = j - 1;
+        }
+        arr[j + 1] = key;
+        i = i + 1;
+    }
+    
+    return arr;
+}
+
+// For equivalence checking:
+// This implementation should be functionally equivalent to sort1.txt
+// Both should produce the same output for any valid input
+// The verifier should prove this equivalence or find a counterexample

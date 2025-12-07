@@ -1,0 +1,43 @@
+FM_Project_Extracted/
+└── FM Project/
+    ├── Main.py
+    ├── requirements.txt
+    ├── examples/
+    │   ├── New folder/
+    │   │   ├── sort1.txt
+    │   │   └── sort2.txt
+    │   └── verification/
+    │       ├── bubble_sort.txt
+    │       ├── if_else.txt
+    │       └── loop.txt
+    └── src/
+        ├── __init__.py
+        ├── gui/
+        │   ├── cfg_view.py
+        │   ├── equivalence_tab.py
+        │   ├── __init__.py
+        │   ├── main_window.py
+        │   ├── results_view.py
+        │   ├── ssa_view.py
+        │   └── verification_tab.py
+        ├── parser/
+        │   ├── ast_nodes.py
+        │   ├── __init__.py
+        │   ├── lexer.py
+        │   └── parser.py
+        ├── smt/
+        │   ├── equivalence.py
+        │   ├── __init__.py
+        │   ├── smt_generator.py
+        │   └── verification.py
+        ├── ssa/
+        │   ├── cfg.py
+        │   ├── __init__.py
+        │   ├── optimizations.py
+        │   └── ssa_converter.py
+        ├── unroller/
+        │   ├── __init__.py
+        │   └── loop_unroller.py
+        └── utils/
+            ├── __init__.py
+            └── z3_wrapper.py
